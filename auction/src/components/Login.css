@@ -1,0 +1,39 @@
+.Logindiv {
+  background-color: #e3f2fd;
+  height: 100vh; 
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+.Logindiv1 {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  width: 450px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+               'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Logindiv2 {
+  height: auto;
+}
+
+.Logindiv3 {
+  padding: 0 10px;
+}
+
+.Loginbtn {
+  background: rgb(32, 157, 207);
+  color: white;
+  height: 50px;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.Logina {
+  text-decoration: none;
+  color: rgb(32, 157, 207);
+}

@@ -1,0 +1,46 @@
+.Regdiv {
+  background-color: #e3f2fd;
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+}
+
+.Regdiv1 {
+  background-color: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin-top: 70px;
+  margin-bottom: 50px;
+  width: 700px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 
+               'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.Regdiv2 {
+  height: auto;
+}
+
+.Regdiv3 {
+  padding: 0 10px;
+}
+
+.Regbtn {
+  background: rgb(32, 157, 207);
+  color: white;
+  height: 50px;
+  width: 90px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 15px;
+}
+
+.parent {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.Rega {
+  text-decoration: none;
+  color: rgb(32, 157, 207);
+}
